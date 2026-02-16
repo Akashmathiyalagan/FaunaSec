@@ -1,0 +1,180 @@
+/* ===============================
+   LOGIN PAGE
+================================ */
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #0c1428 0%, #02040a 60%);
+  overflow: hidden;
+  position: relative;
+}
+
+/* subtle scan-line effect */
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 255, 156, 0.015) 2px,
+    rgba(0, 255, 156, 0.015) 4px
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.login-card {
+  position: relative;
+  z-index: 1;
+  width: 380px;
+  max-width: 90%;
+  background: linear-gradient(180deg, rgba(12, 20, 40, 0.97), rgba(6, 10, 24, 0.98));
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 36px 30px 28px;
+  box-shadow:
+    0 0 60px rgba(0, 255, 156, 0.06),
+    inset 0 0 0 1px rgba(0, 255, 156, 0.04);
+}
+
+/* HEADER */
+.login-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.login-icon {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.login-header h1 {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.25em;
+  color: #00ff9c;
+  margin-bottom: 4px;
+}
+
+.login-subtitle {
+  font-size: 11px;
+  color: #64748b;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* FORM */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #64748b;
+}
+
+.input-group input {
+  background: rgba(2, 6, 23, 0.8);
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #cfd8ff;
+  font-family: "Segoe UI", system-ui, monospace;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input::placeholder {
+  color: #334155;
+}
+
+.input-group input:focus {
+  border-color: rgba(0, 255, 156, 0.5);
+  box-shadow: 0 0 12px rgba(0, 255, 156, 0.15);
+}
+
+/* ERROR */
+.login-error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #ff6b6b;
+  font-size: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+/* BUTTON */
+.login-btn {
+  margin-top: 6px;
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 255, 156, 0.35);
+  background: linear-gradient(180deg, rgba(0, 255, 156, 0.12), rgba(0, 255, 156, 0.04));
+  color: #00ff9c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+}
+
+.login-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, rgba(0, 255, 156, 0.2), rgba(0, 255, 156, 0.08));
+  box-shadow: 0 0 20px rgba(0, 255, 156, 0.25);
+  transform: translateY(-1px);
+}
+
+.login-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* SPINNER */
+.login-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(0, 255, 156, 0.2);
+  border-top-color: #00ff9c;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* FOOTER */
+.login-footer {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: #334155;
+  text-transform: uppercase;
+}
